@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ___QRVERSE___
 QRVERSE is a modern QR Code Generator developed using Python and Streamlit.
 
@@ -20,3 +21,7 @@ Requirement Used
 
 
 
+=======
+# QRVERSE
+An engaging QR CODE GENERATOR using python,streamlit and qrcode
+>>>>>>> origin/main
